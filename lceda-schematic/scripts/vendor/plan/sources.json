@@ -1,0 +1,13 @@
+{
+  "source": "https://github.com/nengjiazhi-stack/jlc-pcb-layout-skill.git",
+  "commit": "b633962856c870414288d87383fccd080e18ee28",
+  "files": {
+    "LICENSE": "7ea31bc6dd31c983b523f685059fa488524fb65c7b0d645af3173e4f912267bc",
+    "scripts/schem.py": "9e930c47f095a188e592b7e83cd395b33100e82fd70d739b61b05dac25a72edf",
+    "assets/chip-variants.json": "e39c50696bc41b4d4778fa90301b8e54dd5f449776c625a427c941f8c711a893",
+    "assets/circuit-blocks.json": "5b5d84d6ad912da674966a5f7df2dfbdea38cd9026035ffbf51bd53b0490016c",
+    "assets/constraints.json": "4655b8f411e01c7b09dcf9853bdeb64baa84fc869c3196e4698cad904a599076",
+    "references/schematic-rules.md": "874933e1f04f433187b76446b7f442bc7cc51049612a180cefb92bb4495a703d",
+    "references/schematic-workflow.md": "d9cab4be72e795e7544a5e1e4a6e70819a8df3870a039ca46d5c384523bae117"
+  }
+}

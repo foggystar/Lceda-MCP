@@ -1,0 +1,42 @@
+{
+  "stage": "layout",
+  "source_access": "schematic_only",
+  "source": "D:/Example/Source/Hub.eprj3",
+  "destination": "new_project",
+  "target": {
+    "path": "D:/Example/Trial/Trial.eprj3",
+    "project": "example-project",
+    "board": "example-board",
+    "pcb": "example-pcb"
+  },
+  "writer": "official_mcp",
+  "allow": {
+    "move": true,
+    "outline": true,
+    "import_sch": true,
+    "pour": true
+  },
+  "locked": [
+    "J1",
+    "U1"
+  ],
+  "limits": {
+    "movable": [
+      "R1",
+      "R2",
+      "C1",
+      "D1"
+    ],
+    "pours": [
+      [
+        "GND",
+        1
+      ],
+      [
+        "GND",
+        2
+      ]
+    ],
+    "schematic": "example-schematic"
+  }
+}

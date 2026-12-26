@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+# Preserve the exact byte streams recorded in vendor manifests.
+lceda-*/scripts/vendor/** -text -whitespace
+lceda-schematic/references/upstream/** -text -whitespace

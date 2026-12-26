@@ -1,0 +1,80 @@
+{
+  "fit": {
+    "source": "https://github.com/v0id-byte/lceda-pcb-automation.git",
+    "commit": "8edf100a2abbc4928f33e6a9d5257c7d7bd1c307",
+    "files": {
+      "LICENSE": "275d69a1f6e24bb898269e39d3410709494ba40e5b3e56ea22622e701d3cf402",
+      "tools/_boot.py": "ef51f1d1f029e3c6cbdea5ca31234aa7c2bc8415df1cb528b3ac8b8afec2dc81",
+      "tools/fit.py": "cf1f38a819ace34800c5614273c5f84c447aeb33665459a61a3d70aac0c2e472",
+      "tools/netdiff.py": "479d2c041ee46cfaac45e06abbf538a0bd28a4aa0697b214cb59fae2285ac47d",
+      "lib/cfg.py": "96aa57d542382021f2a7151e0f1e824014f51c58fd7cd7c0ce5f59586e807ab5",
+      "lib/router.py": "67940936e5b479ca8634ff3ba32070f1bf0ed60991d19035f5527a153edbc617",
+      "lib/pcbgeo.py": "38211cfdf856e511645171845193f796919b29b129415bfffa9602a28bdc1ed1",
+      "references/api-notes.md": "8a7df8e0546aed807668a48a6ea9ca132f6318a7a6ea5f02e8b7f1ec1229c27c",
+      "references/pitfalls.md": "2f60e3ab5ed745686d10051b0757a0ae2903e08839c0acfa9000030a1316fdcf"
+    },
+    "local_overrides": {
+      "tools/fit.py": {
+        "sha256": "4900f95cc6d7026f364a7c82dae53b95896a373d33c71f09de3741b0176d9922",
+        "reason": "Per-part windows and outline margins. Envelope mode handles exact gap and radius boundaries without the real-copper guard band. Original SHA-256 in files."
+      }
+    }
+  },
+  "plan": {
+    "source": "https://github.com/nengjiazhi-stack/jlc-pcb-layout-skill.git",
+    "commit": "b633962856c870414288d87383fccd080e18ee28",
+    "files": {
+      "LICENSE": "7ea31bc6dd31c983b523f685059fa488524fb65c7b0d645af3173e4f912267bc",
+      "scripts/check.py": "feedd78b24d5e7ca97cd4d708ee18ecba8e5a2c107852649cae59fb25c57bc77",
+      "scripts/journal.py": "506f1ec9d2e54498211c9b0008945cf8118ce5e198fb5b02fca7c6c48bc3625e",
+      "scripts/plan.py": "4fe0fc202fe15fe7b26588bfb5bf95539ca6957fa10d762d85254acb628a003a",
+      "scripts/rules.py": "5340c4c98d9aaaa8d3988e0e98368657421277242afeb8375606c4eb35a123a6",
+      "scripts/snap.py": "862b175ff5cd28809f1dcbf6ca003529d399dee5fd8b1d76793d2c5bf097a91b",
+      "assets/chip-variants.json": "e39c50696bc41b4d4778fa90301b8e54dd5f449776c625a427c941f8c711a893",
+      "assets/constraints.json": "4655b8f411e01c7b09dcf9853bdeb64baa84fc869c3196e4698cad904a599076",
+      "assets/plan.example.json": "ace6ed504b4847130b5302aa9646c0bd74c8b2902a552b55dc8a9c121d04317d",
+      "references/chip-variants.md": "8fc4284e62576af6cc21eaed28936d8fe8b24aa281cd0e9a00e219e9f8fde4a7",
+      "references/circuit-blocks.md": "11e6d451f78519c6c5c9b31ec2679cf423e4451504e6d1f33da9bb5c72a2616f",
+      "references/dfm-assembly-rules.md": "b1ec18990dac67ddb5df2a018d82b93d79b08dafe2c0e58c1d4efc54696ba67b",
+      "references/eda-execution.md": "3cef93e8ecd0fdd0afd8674b12b75fe731d8cae685215de2bfbdbfb34700295f",
+      "references/integration.md": "40943f9fa2f810b7e8b83331d577ccf05964ae3dbbfecfca63ab2f2e5af3ae53",
+      "references/layout-plan.md": "f21e0b903ce71e7324e45bb9bea00bfb4a903a963be3b870ff2f11f2e187d8cc",
+      "references/layout-rules.md": "11abe3ee01328573725064d923e3db98a1bfeb077cf4d41f5576400967881b04",
+      "references/routing-aesthetics.md": "380d84c5d6cbd6edb66b4ee1346a3dd804964adb60b1e27e1561b6eeddc44eb7",
+      "references/routing-rules.md": "de57bc82e5dc2f1caf239a44a2538f9f3141916c7ee508a6423dee1d5fbfe8ca",
+      "references/stackup-and-impedance.md": "e3fe627f0afac958ccf03058ff0cc356fbe4aae7eacbaf335894003fdc0cafa9"
+    }
+  },
+  "review": {
+    "source": "https://github.com/daishuge/pcb-skill.git",
+    "commit": "f94a2e9453aee1442a2965805b3e8f33a91c6a04",
+    "files": {
+      "LICENSE": "ca16a988c82622c12407fea77d70769b47eeac61b73e1416fbfa6b414e8abbc9",
+      "scripts/placement/boardmodel.py": "bea7174cebe993db03f0ebad1a6801dbc87efb49d65106f355b51d1c1a4bd2f4",
+      "scripts/placement/body_clearance.py": "89498b8125ded3f47a5ca92d0e3cd70f236fece92028360c3c6e85d4675b03df",
+      "scripts/placement/channels.py": "676ab8a95d6e4d69aae839f0d2514598778c502a6bafc9aac888f2d5492d7162",
+      "scripts/placement/courtyard_check.py": "756daee14c63d28e7150c4bc8ddcc20ec41fb5298640a1405ac24a4b9b4bc190",
+      "scripts/placement/geom2d.py": "d8d06436f13c1825b6936d8402f4204faed55a9b629301f9709d5dd19ea2b667",
+      "scripts/placement/import_easyeda.py": "99a4ec7dc0f4aaeaadfb41ebf6fb50cba25b6c509f989c8b1b50456390d5087f",
+      "scripts/verify/clearance.py": "6abd1cb45ab4fe87ed79e86f46e8c3a52af7ef56d8beee1f22dda1830a8bb67e",
+      "scripts/verify/drill_census.py": "ec9e7dbacbe82e82e26b1527d891cd7089e83e5560d2d9907a64fe9c141bd8cb",
+      "scripts/verify/gerber.py": "bebae878e4f63870cb327ae48acfdde05e026cdc8cf6cde3b5219feb536d3bb8",
+      "scripts/verify/mask_check.py": "3d688168c5a27a848991732b0a5ad876e5f7a5a173c18535eaec91b5d28d3580",
+      "scripts/verify/mesh3d.py": "4b4b5ce156811fb71a742155c6381759d7cfe49ad4cae3881e73578db218aa4c",
+      "scripts/verify/netlist_assert.py": "f7bb8c57d6f9f647ff055c487447cf583a430665844fc31b6e4d596204a586aa",
+      "scripts/verify/outline_check.py": "442720c45a727d877c842fc1cfe4df3c8ccdbca8b5b12356a7c91d1b4fe03ebf",
+      "scripts/verify/pad_reconcile.py": "081158bf32beca46cb11eafa59f5cba245c7ac83495d7e1207a82da80d2b288d",
+      "scripts/verify/raster.py": "d5ca57bb933da1943ff85718401d9c22101b8654b0fdfad54cb8cf58ba5af314",
+      "scripts/placement/README.md": "d03eba65a3e713975f019973c18200adcead4717efa2fb7bcc13a73873674c6a",
+      "scripts/verify/README.md": "d48e908fa085722e128416ed4b6fa5a5884d2075261eaed970c919b3d6992009",
+      "skills/pcb/references/02-review.md": "4e19cb22f36fed4b158139761d8b9bca61e0a55ca3902c467b67768d3d0eb170",
+      "skills/pcb/references/06-mechanical.md": "39596b65278d5bd6f97135823518d0d10789861125add4602d596185e9c29f1f"
+    },
+    "local_overrides": {
+      "scripts/placement/channels.py": {
+        "sha256": "acdbe5727d8bf347ef3a0d5fd032859474af0ca8e457781914812159820253e3",
+        "reason": "Adjustable rounding precision for escape_sides. Default remains 4 digits."
+      }
+    }
+  }
+}

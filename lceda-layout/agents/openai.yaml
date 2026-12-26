@@ -1,0 +1,4 @@
+interface:
+  display_name: "嘉立创 PCB 设计"
+  short_description: "在嘉立创专业版完成板框、布局、布线、铺铜及装配和制造复验"
+  default_prompt: "请用 $lceda-layout 为指定板规划器件位置和通道，在获准的范围内完成 PCB 设计与复验。"

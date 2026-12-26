@@ -1,0 +1,4 @@
+interface:
+  display_name: "嘉立创原理图设计"
+  short_description: "电气选型、模块分区、真实符号和扇出接线、逐脚核验原理图"
+  default_prompt: "请用 $lceda-schematic 设计并按真实引脚绘制嘉立创原理图，保存重开并逐脚核验。"

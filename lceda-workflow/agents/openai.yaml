@@ -1,0 +1,4 @@
+interface:
+  display_name: "嘉立创工程工作流"
+  short_description: "调度多阶段设计、限制读取范围、审查嘉立创工程及独立交付证据"
+  default_prompt: "请用 $lceda-workflow 只读审查指定工程，在独立副本核对原理图、PCB、物料和原生 DRC。"

@@ -1,0 +1,14 @@
+{
+  "stub":20,
+  "modules":[
+    {"id":"A","title":"01   分压网络 A","box":[100,660,425,445],"color":"#00768B"},
+    {"id":"B","title":"02   分压网络 B","box":[575,660,425,445],"color":"#2455A1"}
+  ],
+  "classes":{"3V3":"Power","GND":"Ground","SENSE_A":"BI","SENSE_B":"BI"},
+  "parts":[
+    {"ref":"R1","lcsc":"C25804","module":"A","at":[310,520,0],"pins":{"1":"3V3","2":"SENSE_A"}},
+    {"ref":"R2","lcsc":"C21190","module":"A","at":[310,350,90],"pins":{"1":"SENSE_A","2":"GND"}},
+    {"ref":"R3","lcsc":"C25804","module":"B","at":[790,520,180],"pins":{"1":"3V3","2":"SENSE_B"}},
+    {"ref":"R4","lcsc":"C21190","module":"B","at":[790,350,270],"pins":{"1":"SENSE_B","2":"GND"}}
+  ]
+}
