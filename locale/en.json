@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "EasyEDA Pro MCP",
+    "description": "Connect EasyEDA Pro and Run API Gateway for schematic design, PCB layout and project review. Includes three skills. Requires Windows, EasyEDA Pro and Node.js."
+  }
+}

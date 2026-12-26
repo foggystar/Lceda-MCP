@@ -25,7 +25,7 @@ def fetch(cache, key, repo=None):
     cache.mkdir(parents=True, exist_ok=True)
     dest = cache / key
     with tempfile.TemporaryDirectory(dir=cache) as tmp:
-        root = Path(tmp)
+        root = Path(tmp).resolve()
         if not dest.exists():
             if repo is None:
                 repo = root / "git"
@@ -61,5 +61,6 @@ if __name__ == "__main__":
     parser.add_argument("keys", nargs="+", choices=SOURCES)
     args = parser.parse_args()
     home = Path(os.environ.get("CODEX_HOME", Path.home() / ".codex"))
+    cache = Path(os.environ.get("LCEDA_LIBRARY_HOME", home / "lceda-libraries")).resolve()
     for key in args.keys:
-        fetch(home / "lceda-libraries", key)
+        fetch(cache, key)

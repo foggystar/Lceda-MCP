@@ -1,10 +1,10 @@
 # Run API Gateway
 
-用于嘉立创专业版当前窗口的交互。Codex 服务名 `easyeda-gateway`，任务 writer 填 `gateway`。只读审查的 writer 仍为 `none`。受限的单页任务不能借诊断读取整个工程。隔离副本采集、批量审查和原理图空页扇出沿用[官方会话](backends.md)。
+用于嘉立创专业版当前窗口的交互。DSH 工具前缀 `mcp__easyeda_gateway__`，Codex 服务名 `easyeda-gateway`，任务 writer 填 `gateway`。只读审查的 writer 仍为 `none`。受限的单页任务不能借诊断读取整个工程。隔离副本采集、批量审查和原理图空页扇出沿用[官方会话](backends.md)。
 
 ## 连接和只读定位
 
-进入 lceda-workflow 目录后按授权范围选择命令。首次安装用仓库 scripts/setup_gateway.py 注册插件导出的服务。插件面板应保持打开或最小化。
+进入 lceda-workflow 目录后按授权范围选择命令。首次安装用仓库 scripts/setup_gateway.py 部署插件导出的服务。DSH 由插件注册，不加 --register。插件面板应保持打开或最小化。
 
 ~~~powershell
 node scripts/gateway.cjs

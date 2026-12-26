@@ -2,6 +2,11 @@
 /*
 !/.gitignore
 !/.gitattributes
+!/package.json
+!/cordis.patch.yml
+!/locale/
+!/icon.svg
+*.tgz
 !/README.md
 !/THIRD_PARTY.md
 !/requirements.txt

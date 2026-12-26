@@ -1,0 +1,49 @@
+{
+  "name": "dsh-lceda",
+  "version": "3.2.0",
+  "description": "EasyEDA Pro and Run API Gateway MCP tools with schematic, PCB layout and review skills for DeepSeek Harness on Windows",
+  "repository": "github:foggystar/Lceda-MCP",
+  "homepage": "https://github.com/foggystar/Lceda-MCP/tree/dsh",
+  "engines": {
+    "dsh": "^0.3.0-rc.5"
+  },
+  "dsh": {
+    "bundle": {
+      "platforms": [
+        "win32"
+      ],
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "exports": {
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "cordis.patch.yml",
+    "icon.svg",
+    "locale/*.json",
+    "docs/dsh.md",
+    "THIRD_PARTY.md",
+    "requirements.txt",
+    "scripts/setup_gateway.py",
+    "scripts/prepare_libraries.py",
+    "scripts/dsh_env.ps1",
+    "runtime/mcp-1.30.0/package.json",
+    "runtime/mcp-1.30.0/package-lock.json",
+    "lceda-workflow/",
+    "lceda-layout/",
+    "lceda-schematic/",
+    "!**/__pycache__/**",
+    "!**/*.pyc",
+    "!**/*.eprj*",
+    "!**/*.epcb*",
+    "!**/*.esch*",
+    "!**/*.log",
+    "!**/.env*",
+    "!**/tokens.json",
+    "!**/endpoint.json",
+    "!**/bridge.mjs"
+  ]
+}

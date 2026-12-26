@@ -1,10 +1,10 @@
 # 副本审查与判定
 
-本机入口为 `$HOME\.codex\skills\lceda-workflow\scripts\audit.py`。按范围选择命令。只核对原理图时直接跳到「网表检查」。现场采集前读[官方会话](backends.md)，保持嘉立创客户端就绪，脚本自行执行 MCP help、doctor、session.list。采集需要本机 Node、lceda-pro、独立 MCP SDK 和工具环境中的 Python 3.11+、Shapely 2。独立回放不需客户端。
+从 lceda-workflow 的实际安装目录执行。按范围选择命令。只核对原理图时直接跳到「网表检查」。现场采集前读[官方会话](backends.md)，保持嘉立创客户端就绪，脚本自行执行 MCP help、doctor、session.list。采集需要本机 Node、lceda-pro、独立 MCP SDK 和工具环境中的 Python 3.11+、Shapely 2。独立回放不需客户端。
 
 ~~~powershell
 $py = if ($env:LCEDA_PYTHON) { $env:LCEDA_PYTHON } else { 'python' }
-$audit = Join-Path $HOME '.codex/skills/lceda-workflow/scripts/audit.py'
+$audit = (Resolve-Path -LiteralPath './scripts/audit.py').Path
 $out = Join-Path ([IO.Path]::GetTempPath()) ('audit-' + [guid]::NewGuid().ToString('N'))
 ~~~
 

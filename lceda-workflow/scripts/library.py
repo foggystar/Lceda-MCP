@@ -12,8 +12,9 @@ LIBRARIES = {"design":".codex/skills/easyeda-pcb-design","agent":".agents/skills
 
 def resolve(key, rel):
     folder=Path.home()/LIBRARIES[key]
-    cache=Path(os.environ.get("CODEX_HOME",Path.home()/".codex"))/"lceda-libraries"/key
-    if cache.is_dir():
+    default=Path(os.environ.get("CODEX_HOME",Path.home()/".codex"))/"lceda-libraries"
+    cache=Path(os.environ.get("LCEDA_LIBRARY_HOME",default))/key
+    if os.environ.get("LCEDA_LIBRARY_HOME") or cache.is_dir():
         folder=cache
     manifest=load(BASE/"assets"/"library-lock.json")[key]
     require(rel in manifest and rel!="SKILL.md" and not rel.startswith("agents/"), "未登记的文件或非工具入口")

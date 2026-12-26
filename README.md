@@ -1,6 +1,6 @@
 # Lceda-MCP
 
-嘉立创 EDA 专业版的 Codex 工作流。三个 Skill 共用任务范围和写入检查。Run API Gateway 负责当前画布的交互，官方 `lceda-pro` 会话提供本地路径核对与隔离副本采集。主要工程格式为 `.eprj3`。
+嘉立创 EDA 专业版的 Codex 与 DeepSeek Harness 工作流。三个 Skill 共用任务范围和写入检查。Run API Gateway 负责当前画布的交互，官方 `lceda-pro` 会话提供本地路径核对与隔离副本采集。主要工程格式为 `.eprj3`。
 
 |入口|适用任务|
 |---|---|
@@ -8,7 +8,11 @@
 |[lceda-schematic](lceda-schematic/SKILL.md)|原理图设计、放件、接线、逐脚网表和 ERC|
 |[lceda-layout](lceda-layout/SKILL.md)|板框、接口、布局、布线通道、铺铜与位置回读|
 
-## 快速开始
+## DeepSeek Harness 插件
+
+DSH Desktop 的「添加插件」包名为 `github:foggystar/Lceda-MCP#dsh`。插件同时提供三个 Skill、官方 MCP 和 Run API Gateway。详见[安装和联调](docs/dsh.md)。
+
+## Codex 快速开始
 
 示例使用 Windows PowerShell、Python 3.11+、Node.js 20.17+、Git 和 Codex CLI。在仓库根目录执行。实际连接测试使用嘉立创专业版 4.1.128、Run API Gateway 服务 1.0.0 和 Node.js 24.17.0。
 

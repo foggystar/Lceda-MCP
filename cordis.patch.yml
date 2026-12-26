@@ -1,0 +1,40 @@
+- insert:
+    - id: lceda-pro-mcp
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: lceda
+        transport: stdio
+        command: !!js "process.env.LCEDA_PRO_CLI || 'lceda-pro'"
+        args: [--mcp, stdio]
+        startupTimeoutMs: 30000
+        toolCallTimeoutMs: 240000
+        failOnStartupError: false
+        reconnect:
+          enabled: false
+
+    - id: lceda-gateway-mcp
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: easyeda_gateway
+        transport: stdio
+        command: !!js "process.env.LCEDA_GATEWAY_NODE || 'node'"
+        args:
+          - !!js "(process.env.USERPROFILE || process.env.HOME) + '/.easyeda-gateway/bridge.mjs'"
+          - --mcp-stdio
+        startupTimeoutMs: 30000
+        toolCallTimeoutMs: 240000
+        failOnStartupError: false
+        reconnect:
+          enabled: false
+
+    - id: lceda-skills
+      name: '@deepseek-ai/dsh-skill-filesystem'
+      inject: [pluginPackages]
+      config:
+        providerName: dsh-lceda
+        includeDefaultRoots: false
+        watch: false
+        customSkillDirs:
+          - !!js "ctx.pluginPackages.packageOf('dsh-lceda', ctx.baseUrl).dir + '/lceda-workflow'"
+          - !!js "ctx.pluginPackages.packageOf('dsh-lceda', ctx.baseUrl).dir + '/lceda-layout'"
+          - !!js "ctx.pluginPackages.packageOf('dsh-lceda', ctx.baseUrl).dir + '/lceda-schematic'"

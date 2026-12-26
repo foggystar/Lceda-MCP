@@ -6,7 +6,7 @@
 
 当前画布交互优先用 [Run API Gateway](gateway.md) 的语义工具。独立副本、显式会话和空页扇出用官方 MCP。两个服务的连接状态、工具名称与会话标识分别核对。
 
-1. lceda 使用 help、discover、call，先查实际 schema。doctor 检查 connected、versionMatch、resultChannel，session.list 排除 closed。未打开目标时按授权用新会话，等 waitForReady 后核对绝对路径、工程树 UUID、板绑定。保持用户窗口不变，仅关闭本轮创建且路径核实的会话。
+1. lceda 使用 help、discover、call，先查实际 schema。DSH 中按 mcp__lceda__ 前缀查找，工具名可能附带摘要。doctor 检查 connected、versionMatch、resultChannel，session.list 排除 closed。未打开目标时按授权用新会话，等 waitForReady 后核对绝对路径、工程树 UUID、板绑定。保持用户窗口不变，仅关闭本轮创建且路径核实的会话。
 2. 选择文档后等 tabId 与 waitForDocumentReady。基于当前页的读写串行。原理图 UUID 用于导入变更，页 UUID 用于操作页面。变更前预览替换的封装，导入后重新获取实例和图元 ID。写入只在 [任务检查](task.md) 通过后执行。现场写入保存回执必须是布尔 true，重开后用新回读比对。
 3. scripts/official.cjs 共用独立 SDK 和官方 lceda-pro --mcp stdio。运行 node scripts/official.cjs 只探测连接和会话数量。Node 20.17+，默认读取仓库 runtime/mcp-1.30.0，另可设 LCEDA_MCP_PACKAGE 为可解析 SDK 的绝对 package.json 路径，LCEDA_PRO_CLI 指定客户端。无需 Agent daemon 或 HTTP 网关。
 4. 官方 CLI 可用于离线格式与诊断。先执行 lceda-pro doctor、session list。若从开始选定官方 CLI 为写入端，可用 design 的 references/official-cli.md 及 scripts/lceda_cli.py。超时不能把同一条写操作换通道重放。

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "嘉立创 EDA MCP",
+    "description": "连接嘉立创专业版与 Run API Gateway，绘制原理图、规划 PCB 布局并审查工程。包含三个技能。需要 Windows、嘉立创专业版和 Node.js。可先说“只检查编辑器连接，不修改设计”。"
+  }
+}
